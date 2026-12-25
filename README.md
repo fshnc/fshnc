@@ -1,4 +1,4 @@
-<img src="./swim.svg" alt="fshnc swimming banner" width="100%" />
+<img src="./swm.svg" alt="fshnc swimming banner" width="100%" />
 
 Small, low-overhead tools.
 
